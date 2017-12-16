@@ -2,7 +2,7 @@
 
 ### Here's one of the CATransition Animation Example for Navigating between your controllers
 
-![Navigate Differently](https://giphy.com/gifs/navigate-3ohs7Qzlf9XF54fjIA)
+![Navigate Differently](https://giphy.com/gifs/navigate-3ohs7Qzlf9XF54fjIA.png)
 
 ### And, Here's a flip Animation Example for presenting your controller over another
 
